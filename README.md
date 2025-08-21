@@ -37,6 +37,27 @@ bun dev
 - [React Hook Form](https://react-hook-form.com)
 - [TS Pattern](https://github.com/gvergnaud/ts-pattern)
 
+## 환경 변수 설정
+
+### Hetzner Cloud S3 이미지 업로드 설정
+
+이미지 업로드 기능을 사용하려면 다음 환경 변수를 설정해야 합니다:
+
+```bash
+# Hetzner Cloud S3 Configuration
+HETZNER_ACCESS_KEY_ID=your_access_key_id_here
+HETZNER_SECRET_ACCESS_KEY=your_secret_access_key_here
+HETZNER_REGION=eu-central-1
+HETZNER_BUCKET_NAME=your_bucket_name_here
+HETZNER_ENDPOINT=https://your-bucket-name.eu-central-1.hetzner.com
+```
+
+#### 설정 방법:
+1. Hetzner Cloud Console에서 S3 Object Storage 버킷 생성
+2. Access Key와 Secret Key 생성
+3. 버킷의 Public Read 권한 설정
+4. 위 환경 변수들을 `.env.local` 파일에 추가
+
 ## 사용 가능한 명령어
 
 한글버전 사용

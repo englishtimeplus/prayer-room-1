@@ -4,6 +4,11 @@ const config = {
   darkMode: ['class'],
   content: ['./src/**/*.{ts,tsx}'],
   prefix: '',
+  safelist: [
+    {
+      pattern: /(bg-gradient-to-r|bg-gradient-to-br|from-.*|to-.*)/,
+    },
+  ],
   theme: {
     container: {
       center: true,
